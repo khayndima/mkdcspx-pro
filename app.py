@@ -78,4 +78,4 @@ if st.sidebar.button("🔍 Predict Match"):
     st.subheader("💡 Optimized Parlay")
     parlay, payout = build_parlay(bets)
     for leg, ev in parlay:
-        st.write(f"- {leg} (EV: {ev})
+        st.write(f"- {leg} (EV: {ev})")")
